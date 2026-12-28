@@ -1,0 +1,1001 @@
+Order_ID,Date,Product,Category,Quantity,Unit_Price,Total_Amount,Payment_Mode
+1001,2026-11-03,Veg Sandwich,Food,1,176,176,UPI
+1002,2026-11-24,Cheese Garlic Bread,Food,3,190,570,Cash
+1003,2026-11-20,Brownie,Dessert,1,154,154,Card
+1004,2026-11-14,Iced Latte,Cold Coffee,1,240,240,Cash
+1005,2026-11-13,Iced Latte,Cold Coffee,2,240,480,UPI
+1006,2026-11-26,Paneer Sandwich,Food,1,189,189,UPI
+1007,2026-11-03,Cafe Latte,Hot Coffee,2,190,380,Card
+1008,2026-11-21,Paneer Sandwich,Food,1,210,210,Card
+1009,2026-11-07,Iced Latte,Cold Coffee,1,264,264,UPI
+1010,2026-11-03,Americano,Hot Coffee,2,150,300,Cash
+1011,2026-11-16,Americano,Hot Coffee,1,135,135,UPI
+1012,2026-11-30,Paneer Sandwich,Food,1,210,210,UPI
+1013,2026-11-23,Espresso,Hot Coffee,1,120,120,UPI
+1014,2026-11-23,Cafe Latte,Hot Coffee,2,190,380,UPI
+1015,2026-11-22,Cold Coffee,Cold Coffee,2,220,440,UPI
+1016,2026-11-24,Cappuccino,Hot Coffee,1,198,198,Cash
+1017,2026-11-16,Cafe Latte,Hot Coffee,1,190,190,UPI
+1018,2026-11-04,Veg Sandwich,Food,3,160,480,UPI
+1019,2026-11-26,Espresso,Hot Coffee,1,120,120,UPI
+1020,2026-11-14,Paneer Sandwich,Food,1,210,210,UPI
+1021,2026-11-16,Cheese Garlic Bread,Food,1,190,190,UPI
+1022,2026-11-12,Cold Coffee,Cold Coffee,1,242,242,UPI
+1023,2026-11-06,Cappuccino,Hot Coffee,2,180,360,UPI
+1024,2026-11-28,Masala Tea,Tea,2,80,160,Cash
+1025,2026-11-24,Americano,Hot Coffee,2,135,270,Card
+1026,2026-11-20,Cold Coffee,Cold Coffee,1,242,242,UPI
+1027,2026-11-13,Cheesecake,Dessert,1,230,230,Card
+1028,2026-11-25,Blueberry Muffin,Dessert,1,143,143,Card
+1029,2026-11-17,Veg Sandwich,Food,1,160,160,Cash
+1030,2026-11-14,Cafe Latte,Hot Coffee,1,209,209,Cash
+1031,2026-11-14,Green Tea,Tea,1,99,99,Cash
+1032,2026-11-07,Green Tea,Tea,1,90,90,Cash
+1033,2026-11-03,Cold Coffee,Cold Coffee,1,242,242,Cash
+1034,2026-11-17,Masala Tea,Tea,2,80,160,UPI
+1035,2026-11-27,Espresso,Hot Coffee,1,132,132,Card
+1036,2026-11-02,Cappuccino,Hot Coffee,1,162,162,UPI
+1037,2026-11-26,Iced Latte,Cold Coffee,2,216,432,Cash
+1038,2026-11-25,Cappuccino,Hot Coffee,2,180,360,UPI
+1039,2026-11-09,Cappuccino,Hot Coffee,2,198,396,UPI
+1040,2026-11-19,Paneer Sandwich,Food,1,210,210,UPI
+1041,2026-11-05,Blueberry Muffin,Dessert,2,130,260,UPI
+1042,2026-11-23,Chocolate Frappe,Cold Coffee,1,260,260,UPI
+1043,2026-11-22,Paneer Sandwich,Food,1,210,210,UPI
+1044,2026-11-11,Blueberry Muffin,Dessert,1,143,143,UPI
+1045,2026-11-03,Cappuccino,Hot Coffee,1,198,198,UPI
+1046,2026-11-30,Cold Coffee,Cold Coffee,1,198,198,UPI
+1047,2026-11-14,Cold Coffee,Cold Coffee,1,220,220,Card
+1048,2026-11-27,Americano,Hot Coffee,2,150,300,UPI
+1049,2026-11-21,Veg Sandwich,Food,1,160,160,UPI
+1050,2026-11-24,Cold Coffee,Cold Coffee,1,220,220,UPI
+1051,2026-11-23,Iced Latte,Cold Coffee,1,264,264,UPI
+1052,2026-11-06,Cappuccino,Hot Coffee,1,180,180,UPI
+1053,2026-11-11,Cappuccino,Hot Coffee,1,180,180,Cash
+1054,2026-11-15,Brownie,Dessert,1,126,126,Card
+1055,2026-11-15,Espresso,Hot Coffee,1,132,132,UPI
+1056,2026-11-02,Cafe Latte,Hot Coffee,2,171,342,Cash
+1057,2026-11-17,Cafe Latte,Hot Coffee,3,190,570,UPI
+1058,2026-11-05,Iced Latte,Cold Coffee,1,264,264,UPI
+1059,2026-11-23,Chocolate Frappe,Cold Coffee,1,286,286,UPI
+1060,2026-11-21,Iced Latte,Cold Coffee,2,240,480,UPI
+1061,2026-11-28,Americano,Hot Coffee,4,150,600,UPI
+1062,2026-11-23,Cafe Latte,Hot Coffee,1,171,171,Cash
+1063,2026-11-11,Paneer Sandwich,Food,2,231,462,Cash
+1064,2026-11-30,Masala Tea,Tea,2,72,144,UPI
+1065,2026-11-13,Masala Tea,Tea,2,72,144,UPI
+1066,2026-11-10,Green Tea,Tea,1,90,90,UPI
+1067,2026-11-28,Veg Sandwich,Food,1,144,144,UPI
+1068,2026-11-12,Espresso,Hot Coffee,1,108,108,UPI
+1069,2026-11-03,Cold Coffee,Cold Coffee,1,220,220,Cash
+1070,2026-11-15,Chocolate Frappe,Cold Coffee,1,260,260,Card
+1071,2026-11-24,Cold Coffee,Cold Coffee,1,220,220,UPI
+1072,2026-11-06,Paneer Sandwich,Food,1,210,210,UPI
+1073,2026-11-14,Iced Latte,Cold Coffee,1,240,240,Cash
+1074,2026-11-04,Veg Sandwich,Food,2,160,320,Cash
+1075,2026-11-21,Cheese Garlic Bread,Food,1,190,190,UPI
+1076,2026-11-15,Iced Latte,Cold Coffee,1,240,240,UPI
+1077,2026-11-10,Brownie,Dessert,2,154,308,Cash
+1078,2026-11-07,Chocolate Frappe,Cold Coffee,2,234,468,Card
+1079,2026-11-17,Cheese Garlic Bread,Food,4,190,760,UPI
+1080,2026-11-21,Cold Coffee,Cold Coffee,2,220,440,Card
+1081,2026-11-29,Iced Latte,Cold Coffee,2,240,480,UPI
+1082,2026-11-14,Chocolate Frappe,Cold Coffee,1,286,286,Cash
+1083,2026-11-05,Americano,Hot Coffee,1,150,150,UPI
+1084,2026-11-25,Cold Coffee,Cold Coffee,1,220,220,UPI
+1085,2026-11-19,Brownie,Dessert,1,140,140,UPI
+1086,2026-11-22,Masala Tea,Tea,3,88,264,UPI
+1087,2026-11-03,Cappuccino,Hot Coffee,1,180,180,UPI
+1088,2026-11-10,Cold Coffee,Cold Coffee,1,220,220,UPI
+1089,2026-11-24,Cappuccino,Hot Coffee,1,162,162,UPI
+1090,2026-11-25,Espresso,Hot Coffee,1,120,120,UPI
+1091,2026-11-14,Brownie,Dessert,1,140,140,Cash
+1092,2026-11-25,Cold Coffee,Cold Coffee,1,220,220,Card
+1093,2026-11-26,Cafe Latte,Hot Coffee,3,190,570,Cash
+1094,2026-11-12,Chocolate Frappe,Cold Coffee,1,260,260,UPI
+1095,2026-11-27,Espresso,Hot Coffee,2,132,264,UPI
+1096,2026-11-09,Cafe Latte,Hot Coffee,2,209,418,Card
+1097,2026-11-08,Green Tea,Tea,1,81,81,UPI
+1098,2026-11-21,Masala Tea,Tea,1,72,72,UPI
+1099,2026-11-20,Blueberry Muffin,Dessert,2,130,260,Card
+1100,2026-11-05,Masala Tea,Tea,1,88,88,Card
+1101,2026-11-25,Iced Latte,Cold Coffee,3,240,720,UPI
+1102,2026-11-06,Veg Sandwich,Food,1,176,176,Cash
+1103,2026-11-25,Brownie,Dessert,1,140,140,UPI
+1104,2026-11-01,Veg Sandwich,Food,2,160,320,Cash
+1105,2026-11-24,Cheesecake,Dessert,1,230,230,UPI
+1106,2026-11-24,Veg Sandwich,Food,1,160,160,UPI
+1107,2026-11-24,Cheese Garlic Bread,Food,3,171,513,UPI
+1108,2026-11-20,Americano,Hot Coffee,1,150,150,UPI
+1109,2026-11-15,Veg Sandwich,Food,1,160,160,Cash
+1110,2026-11-22,Cold Coffee,Cold Coffee,1,220,220,UPI
+1111,2026-11-09,Chocolate Frappe,Cold Coffee,1,234,234,Card
+1112,2026-11-24,Masala Tea,Tea,2,80,160,Cash
+1113,2026-11-17,Cheesecake,Dessert,2,253,506,UPI
+1114,2026-11-14,Blueberry Muffin,Dessert,1,130,130,Cash
+1115,2026-11-16,Cafe Latte,Hot Coffee,2,190,380,UPI
+1116,2026-11-18,Veg Sandwich,Food,1,176,176,UPI
+1117,2026-11-02,Veg Sandwich,Food,1,160,160,UPI
+1118,2026-11-05,Cold Coffee,Cold Coffee,1,220,220,Card
+1119,2026-11-08,Cappuccino,Hot Coffee,4,180,720,Cash
+1120,2026-11-04,Espresso,Hot Coffee,1,120,120,Card
+1121,2026-11-14,Veg Sandwich,Food,1,160,160,Card
+1122,2026-11-21,Iced Latte,Cold Coffee,1,240,240,Card
+1123,2026-11-20,Blueberry Muffin,Dessert,2,130,260,UPI
+1124,2026-11-15,Iced Latte,Cold Coffee,1,240,240,Card
+1125,2026-11-26,Blueberry Muffin,Dessert,1,117,117,UPI
+1126,2026-11-17,Cold Coffee,Cold Coffee,2,242,484,UPI
+1127,2026-11-03,Paneer Sandwich,Food,1,231,231,UPI
+1128,2026-11-23,Americano,Hot Coffee,1,135,135,UPI
+1129,2026-11-18,Chocolate Frappe,Cold Coffee,1,260,260,UPI
+1130,2026-11-20,Paneer Sandwich,Food,1,231,231,UPI
+1131,2026-11-17,Brownie,Dessert,1,140,140,UPI
+1132,2026-11-17,Paneer Sandwich,Food,2,231,462,UPI
+1133,2026-11-03,Espresso,Hot Coffee,1,120,120,Card
+1134,2026-11-17,Cold Coffee,Cold Coffee,2,242,484,Cash
+1135,2026-11-24,Espresso,Hot Coffee,4,108,432,UPI
+1136,2026-11-10,Americano,Hot Coffee,1,150,150,UPI
+1137,2026-11-19,Green Tea,Tea,1,90,90,UPI
+1138,2026-11-01,Veg Sandwich,Food,3,176,528,UPI
+1139,2026-11-11,Veg Sandwich,Food,1,160,160,Cash
+1140,2026-11-14,Cheese Garlic Bread,Food,2,190,380,UPI
+1141,2026-11-30,Veg Sandwich,Food,2,144,288,Cash
+1142,2026-11-07,Paneer Sandwich,Food,1,210,210,Cash
+1143,2026-11-09,Espresso,Hot Coffee,1,132,132,UPI
+1144,2026-11-13,Cafe Latte,Hot Coffee,1,171,171,Card
+1145,2026-11-30,Masala Tea,Tea,1,80,80,UPI
+1146,2026-11-26,Cheese Garlic Bread,Food,1,190,190,Card
+1147,2026-11-02,Espresso,Hot Coffee,1,132,132,Cash
+1148,2026-11-08,Iced Latte,Cold Coffee,2,240,480,Cash
+1149,2026-11-25,Green Tea,Tea,2,90,180,Cash
+1150,2026-11-02,Espresso,Hot Coffee,2,120,240,Cash
+1151,2026-11-26,Cold Coffee,Cold Coffee,1,220,220,Card
+1152,2026-11-09,Cheese Garlic Bread,Food,1,190,190,UPI
+1153,2026-11-28,Green Tea,Tea,1,81,81,Cash
+1154,2026-11-09,Cafe Latte,Hot Coffee,1,209,209,Cash
+1155,2026-11-14,Cheese Garlic Bread,Food,3,190,570,UPI
+1156,2026-11-20,Cold Coffee,Cold Coffee,1,220,220,Card
+1157,2026-11-04,Cheese Garlic Bread,Food,1,190,190,UPI
+1158,2026-11-17,Cafe Latte,Hot Coffee,2,190,380,UPI
+1159,2026-11-16,Chocolate Frappe,Cold Coffee,1,234,234,UPI
+1160,2026-11-24,Cold Coffee,Cold Coffee,1,198,198,UPI
+1161,2026-11-30,Cafe Latte,Hot Coffee,1,171,171,Cash
+1162,2026-11-20,Cheese Garlic Bread,Food,1,190,190,UPI
+1163,2026-11-13,Cappuccino,Hot Coffee,2,180,360,UPI
+1164,2026-11-13,Americano,Hot Coffee,1,150,150,UPI
+1165,2026-11-13,Cold Coffee,Cold Coffee,3,220,660,UPI
+1166,2026-11-25,Veg Sandwich,Food,2,160,320,Cash
+1167,2026-11-10,Paneer Sandwich,Food,2,210,420,Card
+1168,2026-11-06,Blueberry Muffin,Dessert,1,130,130,UPI
+1169,2026-11-11,Cafe Latte,Hot Coffee,1,190,190,UPI
+1170,2026-11-01,Cold Coffee,Cold Coffee,2,242,484,UPI
+1171,2026-11-04,Cappuccino,Hot Coffee,1,198,198,UPI
+1172,2026-11-03,Chocolate Frappe,Cold Coffee,1,286,286,UPI
+1173,2026-11-24,Blueberry Muffin,Dessert,2,143,286,UPI
+1174,2026-11-22,Green Tea,Tea,1,90,90,UPI
+1175,2026-11-21,Chocolate Frappe,Cold Coffee,2,234,468,UPI
+1176,2026-11-14,Cold Coffee,Cold Coffee,3,220,660,UPI
+1177,2026-11-22,Brownie,Dessert,2,140,280,UPI
+1178,2026-11-05,Iced Latte,Cold Coffee,1,240,240,Cash
+1179,2026-11-28,Cappuccino,Hot Coffee,2,180,360,Cash
+1180,2026-11-16,Cold Coffee,Cold Coffee,1,220,220,UPI
+1181,2026-11-29,Americano,Hot Coffee,2,150,300,Cash
+1182,2026-11-05,Cappuccino,Hot Coffee,2,198,396,Card
+1183,2026-11-15,Espresso,Hot Coffee,2,108,216,UPI
+1184,2026-11-21,Iced Latte,Cold Coffee,1,240,240,UPI
+1185,2026-11-15,Masala Tea,Tea,1,80,80,UPI
+1186,2026-11-14,Cold Coffee,Cold Coffee,1,242,242,Cash
+1187,2026-11-05,Cold Coffee,Cold Coffee,1,220,220,UPI
+1188,2026-11-12,Cheesecake,Dessert,1,207,207,Cash
+1189,2026-11-08,Veg Sandwich,Food,1,160,160,UPI
+1190,2026-11-10,Chocolate Frappe,Cold Coffee,1,234,234,UPI
+1191,2026-11-21,Cafe Latte,Hot Coffee,2,190,380,Card
+1192,2026-11-19,Cheese Garlic Bread,Food,3,209,627,UPI
+1193,2026-11-19,Cafe Latte,Hot Coffee,1,190,190,Card
+1194,2026-11-11,Cafe Latte,Hot Coffee,2,209,418,Card
+1195,2026-11-29,Brownie,Dessert,1,140,140,Card
+1196,2026-11-03,Iced Latte,Cold Coffee,1,264,264,UPI
+1197,2026-11-11,Veg Sandwich,Food,1,160,160,Cash
+1198,2026-11-04,Chocolate Frappe,Cold Coffee,2,286,572,UPI
+1199,2026-11-11,Masala Tea,Tea,3,80,240,UPI
+1200,2026-11-29,Cafe Latte,Hot Coffee,2,190,380,Card
+1201,2026-11-11,Cafe Latte,Hot Coffee,3,190,570,Cash
+1202,2026-11-28,Cafe Latte,Hot Coffee,4,190,760,UPI
+1203,2026-11-15,Cappuccino,Hot Coffee,1,180,180,UPI
+1204,2026-11-21,Cheese Garlic Bread,Food,1,171,171,Cash
+1205,2026-11-14,Cafe Latte,Hot Coffee,1,171,171,Cash
+1206,2026-11-08,Chocolate Frappe,Cold Coffee,4,260,1040,UPI
+1207,2026-11-23,Paneer Sandwich,Food,1,231,231,Card
+1208,2026-11-30,Veg Sandwich,Food,1,160,160,UPI
+1209,2026-11-08,Cold Coffee,Cold Coffee,2,220,440,UPI
+1210,2026-11-24,Iced Latte,Cold Coffee,1,264,264,Cash
+1211,2026-11-08,Blueberry Muffin,Dessert,2,130,260,Card
+1212,2026-11-22,Green Tea,Tea,1,81,81,UPI
+1213,2026-11-24,Paneer Sandwich,Food,3,210,630,UPI
+1214,2026-11-14,Brownie,Dessert,2,126,252,UPI
+1215,2026-11-23,Veg Sandwich,Food,1,160,160,Card
+1216,2026-11-09,Cappuccino,Hot Coffee,2,180,360,UPI
+1217,2026-11-03,Chocolate Frappe,Cold Coffee,1,260,260,UPI
+1218,2026-11-03,Americano,Hot Coffee,1,135,135,Card
+1219,2026-11-14,Masala Tea,Tea,1,80,80,UPI
+1220,2026-11-28,Cheesecake,Dessert,2,230,460,UPI
+1221,2026-11-04,Iced Latte,Cold Coffee,1,240,240,UPI
+1222,2026-11-14,Cold Coffee,Cold Coffee,1,220,220,Cash
+1223,2026-11-22,Espresso,Hot Coffee,2,120,240,UPI
+1224,2026-11-07,Cheesecake,Dessert,1,230,230,UPI
+1225,2026-11-22,Americano,Hot Coffee,1,150,150,UPI
+1226,2026-11-10,Espresso,Hot Coffee,1,120,120,Cash
+1227,2026-11-25,Cafe Latte,Hot Coffee,1,171,171,Cash
+1228,2026-11-18,Americano,Hot Coffee,2,165,330,UPI
+1229,2026-11-17,Iced Latte,Cold Coffee,1,264,264,UPI
+1230,2026-11-06,Iced Latte,Cold Coffee,1,240,240,Card
+1231,2026-11-14,Cafe Latte,Hot Coffee,3,190,570,UPI
+1232,2026-11-26,Espresso,Hot Coffee,1,120,120,UPI
+1233,2026-11-01,Americano,Hot Coffee,2,150,300,UPI
+1234,2026-11-23,Cold Coffee,Cold Coffee,1,220,220,UPI
+1235,2026-11-15,Americano,Hot Coffee,2,150,300,UPI
+1236,2026-11-22,Green Tea,Tea,2,81,162,UPI
+1237,2026-11-20,Cappuccino,Hot Coffee,2,198,396,UPI
+1238,2026-11-13,Cafe Latte,Hot Coffee,1,190,190,UPI
+1239,2026-11-10,Cold Coffee,Cold Coffee,1,220,220,Cash
+1240,2026-11-19,Cold Coffee,Cold Coffee,2,242,484,UPI
+1241,2026-11-05,Espresso,Hot Coffee,1,120,120,UPI
+1242,2026-11-18,Americano,Hot Coffee,1,150,150,Cash
+1243,2026-11-03,Cheese Garlic Bread,Food,1,190,190,UPI
+1244,2026-11-20,Espresso,Hot Coffee,3,120,360,Cash
+1245,2026-11-19,Iced Latte,Cold Coffee,2,240,480,UPI
+1246,2026-11-03,Iced Latte,Cold Coffee,1,240,240,Cash
+1247,2026-11-23,Cold Coffee,Cold Coffee,2,198,396,UPI
+1248,2026-11-13,Cold Coffee,Cold Coffee,1,242,242,UPI
+1249,2026-11-24,Veg Sandwich,Food,1,160,160,UPI
+1250,2026-11-02,Paneer Sandwich,Food,1,210,210,UPI
+1251,2026-11-06,Cafe Latte,Hot Coffee,1,190,190,UPI
+1252,2026-11-15,Cafe Latte,Hot Coffee,1,190,190,Cash
+1253,2026-11-06,Cafe Latte,Hot Coffee,2,190,380,Cash
+1254,2026-11-10,Iced Latte,Cold Coffee,2,264,528,UPI
+1255,2026-11-20,Green Tea,Tea,1,90,90,Card
+1256,2026-11-05,Cappuccino,Hot Coffee,1,180,180,Cash
+1257,2026-11-21,Cold Coffee,Cold Coffee,1,242,242,Card
+1258,2026-11-04,Brownie,Dessert,3,140,420,Cash
+1259,2026-11-06,Espresso,Hot Coffee,2,108,216,Cash
+1260,2026-11-18,Iced Latte,Cold Coffee,3,216,648,UPI
+1261,2026-11-24,Veg Sandwich,Food,1,160,160,Cash
+1262,2026-11-06,Cappuccino,Hot Coffee,1,162,162,Card
+1263,2026-11-09,Espresso,Hot Coffee,1,120,120,UPI
+1264,2026-11-28,Cappuccino,Hot Coffee,1,198,198,UPI
+1265,2026-11-30,Brownie,Dessert,1,140,140,UPI
+1266,2026-11-18,Espresso,Hot Coffee,1,120,120,Card
+1267,2026-11-14,Cappuccino,Hot Coffee,4,180,720,UPI
+1268,2026-11-11,Espresso,Hot Coffee,1,120,120,Cash
+1269,2026-11-19,Americano,Hot Coffee,1,150,150,Cash
+1270,2026-11-18,Masala Tea,Tea,2,80,160,Card
+1271,2026-11-09,Cafe Latte,Hot Coffee,1,190,190,UPI
+1272,2026-11-01,Chocolate Frappe,Cold Coffee,2,234,468,Cash
+1273,2026-11-05,Chocolate Frappe,Cold Coffee,1,260,260,Card
+1274,2026-11-29,Paneer Sandwich,Food,2,231,462,UPI
+1275,2026-11-13,Espresso,Hot Coffee,1,108,108,Cash
+1276,2026-11-15,Cheese Garlic Bread,Food,1,190,190,UPI
+1277,2026-11-15,Masala Tea,Tea,2,80,160,Cash
+1278,2026-11-24,Cappuccino,Hot Coffee,1,198,198,UPI
+1279,2026-11-02,Veg Sandwich,Food,1,160,160,UPI
+1280,2026-11-03,Cheese Garlic Bread,Food,1,190,190,UPI
+1281,2026-11-09,Cafe Latte,Hot Coffee,1,190,190,UPI
+1282,2026-11-15,Brownie,Dessert,2,140,280,UPI
+1283,2026-11-21,Iced Latte,Cold Coffee,1,240,240,Cash
+1284,2026-11-15,Masala Tea,Tea,1,72,72,UPI
+1285,2026-11-14,Blueberry Muffin,Dessert,1,117,117,UPI
+1286,2026-11-29,Cold Coffee,Cold Coffee,2,242,484,Cash
+1287,2026-11-05,Paneer Sandwich,Food,1,210,210,Cash
+1288,2026-11-18,Cafe Latte,Hot Coffee,2,171,342,UPI
+1289,2026-11-17,Paneer Sandwich,Food,2,210,420,Card
+1290,2026-11-15,Masala Tea,Tea,1,72,72,UPI
+1291,2026-11-25,Cappuccino,Hot Coffee,2,180,360,Cash
+1292,2026-11-09,Cold Coffee,Cold Coffee,1,220,220,UPI
+1293,2026-11-29,Cafe Latte,Hot Coffee,1,190,190,Cash
+1294,2026-11-10,Americano,Hot Coffee,2,150,300,Card
+1295,2026-11-17,Espresso,Hot Coffee,2,120,240,Cash
+1296,2026-11-16,Cold Coffee,Cold Coffee,1,220,220,UPI
+1297,2026-11-26,Espresso,Hot Coffee,1,120,120,Cash
+1298,2026-11-14,Cappuccino,Hot Coffee,1,180,180,UPI
+1299,2026-11-09,Veg Sandwich,Food,1,160,160,Cash
+1300,2026-11-01,Green Tea,Tea,1,99,99,Cash
+1301,2026-11-11,Veg Sandwich,Food,1,160,160,Card
+1302,2026-11-25,Cafe Latte,Hot Coffee,1,190,190,UPI
+1303,2026-11-01,Cheese Garlic Bread,Food,1,209,209,UPI
+1304,2026-11-27,Chocolate Frappe,Cold Coffee,2,260,520,UPI
+1305,2026-11-17,Cappuccino,Hot Coffee,1,198,198,UPI
+1306,2026-11-05,Cappuccino,Hot Coffee,2,180,360,UPI
+1307,2026-11-10,Green Tea,Tea,1,90,90,UPI
+1308,2026-11-17,Cappuccino,Hot Coffee,1,180,180,Cash
+1309,2026-11-10,Iced Latte,Cold Coffee,1,240,240,UPI
+1310,2026-11-04,Blueberry Muffin,Dessert,1,130,130,UPI
+1311,2026-11-20,Espresso,Hot Coffee,1,132,132,UPI
+1312,2026-11-21,Espresso,Hot Coffee,1,108,108,Card
+1313,2026-11-04,Blueberry Muffin,Dessert,2,130,260,Cash
+1314,2026-11-09,Chocolate Frappe,Cold Coffee,1,234,234,UPI
+1315,2026-11-08,Cappuccino,Hot Coffee,2,198,396,UPI
+1316,2026-11-20,Cheese Garlic Bread,Food,1,190,190,UPI
+1317,2026-11-22,Cheese Garlic Bread,Food,2,190,380,UPI
+1318,2026-11-22,Chocolate Frappe,Cold Coffee,1,286,286,UPI
+1319,2026-11-29,Masala Tea,Tea,1,80,80,UPI
+1320,2026-11-24,Cafe Latte,Hot Coffee,1,171,171,Card
+1321,2026-11-10,Espresso,Hot Coffee,3,120,360,UPI
+1322,2026-11-04,Chocolate Frappe,Cold Coffee,1,260,260,Cash
+1323,2026-11-19,Cafe Latte,Hot Coffee,1,209,209,UPI
+1324,2026-11-28,Masala Tea,Tea,1,88,88,Card
+1325,2026-11-30,Paneer Sandwich,Food,2,210,420,Card
+1326,2026-11-07,Espresso,Hot Coffee,1,132,132,Cash
+1327,2026-11-08,Chocolate Frappe,Cold Coffee,1,260,260,UPI
+1328,2026-11-02,Cafe Latte,Hot Coffee,1,190,190,UPI
+1329,2026-11-05,Cheese Garlic Bread,Food,3,190,570,Cash
+1330,2026-11-17,Cafe Latte,Hot Coffee,1,190,190,Cash
+1331,2026-11-17,Masala Tea,Tea,1,80,80,UPI
+1332,2026-11-12,Chocolate Frappe,Cold Coffee,3,260,780,UPI
+1333,2026-11-10,Cold Coffee,Cold Coffee,1,220,220,UPI
+1334,2026-11-25,Green Tea,Tea,1,90,90,Cash
+1335,2026-11-14,Veg Sandwich,Food,1,160,160,Cash
+1336,2026-11-25,Chocolate Frappe,Cold Coffee,1,234,234,Cash
+1337,2026-11-29,Veg Sandwich,Food,1,176,176,Cash
+1338,2026-11-10,Blueberry Muffin,Dessert,1,130,130,UPI
+1339,2026-11-07,Cold Coffee,Cold Coffee,2,198,396,UPI
+1340,2026-11-29,Iced Latte,Cold Coffee,2,240,480,UPI
+1341,2026-11-20,Espresso,Hot Coffee,1,132,132,Cash
+1342,2026-11-09,Paneer Sandwich,Food,1,210,210,UPI
+1343,2026-11-19,Iced Latte,Cold Coffee,1,264,264,UPI
+1344,2026-11-16,Cold Coffee,Cold Coffee,3,220,660,UPI
+1345,2026-11-28,Americano,Hot Coffee,1,150,150,UPI
+1346,2026-11-08,Cheese Garlic Bread,Food,1,190,190,UPI
+1347,2026-11-30,Cold Coffee,Cold Coffee,1,198,198,UPI
+1348,2026-11-29,Green Tea,Tea,1,90,90,UPI
+1349,2026-11-06,Cappuccino,Hot Coffee,1,198,198,Cash
+1350,2026-11-05,Cheesecake,Dessert,2,230,460,UPI
+1351,2026-11-16,Cappuccino,Hot Coffee,1,180,180,UPI
+1352,2026-11-02,Cappuccino,Hot Coffee,2,198,396,UPI
+1353,2026-11-09,Cheese Garlic Bread,Food,1,190,190,Cash
+1354,2026-11-14,Brownie,Dessert,2,140,280,UPI
+1355,2026-11-30,Cappuccino,Hot Coffee,2,198,396,Cash
+1356,2026-11-30,Iced Latte,Cold Coffee,4,240,960,Card
+1357,2026-11-05,Veg Sandwich,Food,1,160,160,Cash
+1358,2026-11-27,Cheese Garlic Bread,Food,1,190,190,UPI
+1359,2026-11-03,Cold Coffee,Cold Coffee,1,242,242,Cash
+1360,2026-11-23,Iced Latte,Cold Coffee,1,216,216,UPI
+1361,2026-11-26,Veg Sandwich,Food,1,144,144,UPI
+1362,2026-11-27,Veg Sandwich,Food,4,160,640,UPI
+1363,2026-11-07,Veg Sandwich,Food,4,144,576,UPI
+1364,2026-11-27,Chocolate Frappe,Cold Coffee,1,234,234,UPI
+1365,2026-11-04,Americano,Hot Coffee,1,165,165,UPI
+1366,2026-11-16,Brownie,Dessert,2,140,280,UPI
+1367,2026-11-15,Cheese Garlic Bread,Food,3,190,570,UPI
+1368,2026-11-10,Paneer Sandwich,Food,1,210,210,UPI
+1369,2026-11-01,Americano,Hot Coffee,1,135,135,Card
+1370,2026-11-24,Cappuccino,Hot Coffee,2,162,324,UPI
+1371,2026-11-11,Veg Sandwich,Food,1,160,160,Cash
+1372,2026-11-20,Espresso,Hot Coffee,1,108,108,UPI
+1373,2026-11-13,Blueberry Muffin,Dessert,4,130,520,UPI
+1374,2026-11-12,Cold Coffee,Cold Coffee,4,220,880,UPI
+1375,2026-11-27,Veg Sandwich,Food,2,160,320,UPI
+1376,2026-11-03,Cheese Garlic Bread,Food,2,209,418,UPI
+1377,2026-11-23,Cold Coffee,Cold Coffee,1,220,220,UPI
+1378,2026-11-23,Cafe Latte,Hot Coffee,1,190,190,UPI
+1379,2026-11-12,Masala Tea,Tea,1,80,80,UPI
+1380,2026-11-08,Chocolate Frappe,Cold Coffee,1,260,260,UPI
+1381,2026-11-01,Cold Coffee,Cold Coffee,1,220,220,UPI
+1382,2026-11-29,Masala Tea,Tea,1,72,72,UPI
+1383,2026-11-29,Brownie,Dessert,1,140,140,UPI
+1384,2026-11-08,Iced Latte,Cold Coffee,2,240,480,UPI
+1385,2026-11-01,Cappuccino,Hot Coffee,1,180,180,UPI
+1386,2026-11-04,Cold Coffee,Cold Coffee,1,198,198,UPI
+1387,2026-11-03,Cold Coffee,Cold Coffee,1,220,220,UPI
+1388,2026-11-25,Cappuccino,Hot Coffee,1,180,180,Card
+1389,2026-11-27,Cappuccino,Hot Coffee,2,180,360,UPI
+1390,2026-11-05,Green Tea,Tea,1,90,90,UPI
+1391,2026-11-23,Cold Coffee,Cold Coffee,1,242,242,UPI
+1392,2026-11-06,Cheesecake,Dessert,2,230,460,Card
+1393,2026-11-12,Cafe Latte,Hot Coffee,1,190,190,UPI
+1394,2026-11-18,Americano,Hot Coffee,1,150,150,UPI
+1395,2026-11-22,Veg Sandwich,Food,1,160,160,Card
+1396,2026-11-27,Cheese Garlic Bread,Food,1,171,171,UPI
+1397,2026-11-02,Cafe Latte,Hot Coffee,1,190,190,Card
+1398,2026-11-06,Cappuccino,Hot Coffee,1,162,162,UPI
+1399,2026-11-09,Cappuccino,Hot Coffee,1,162,162,Cash
+1400,2026-11-10,Iced Latte,Cold Coffee,1,240,240,UPI
+1401,2026-11-30,Iced Latte,Cold Coffee,1,240,240,UPI
+1402,2026-11-24,Cafe Latte,Hot Coffee,1,209,209,Card
+1403,2026-11-10,Espresso,Hot Coffee,2,108,216,UPI
+1404,2026-11-30,Iced Latte,Cold Coffee,1,240,240,Card
+1405,2026-11-15,Cheesecake,Dessert,1,230,230,UPI
+1406,2026-11-16,Masala Tea,Tea,1,80,80,Cash
+1407,2026-11-14,Iced Latte,Cold Coffee,1,264,264,Card
+1408,2026-11-05,Americano,Hot Coffee,1,150,150,UPI
+1409,2026-11-29,Cafe Latte,Hot Coffee,2,190,380,Card
+1410,2026-11-01,Cafe Latte,Hot Coffee,2,171,342,UPI
+1411,2026-11-06,Veg Sandwich,Food,1,144,144,Cash
+1412,2026-11-07,Cheese Garlic Bread,Food,1,171,171,UPI
+1413,2026-11-09,Brownie,Dessert,2,140,280,UPI
+1414,2026-11-04,Blueberry Muffin,Dessert,1,130,130,Cash
+1415,2026-11-01,Blueberry Muffin,Dessert,1,130,130,UPI
+1416,2026-11-21,Cheesecake,Dessert,1,230,230,UPI
+1417,2026-11-30,Americano,Hot Coffee,1,165,165,UPI
+1418,2026-11-04,Cappuccino,Hot Coffee,2,180,360,Card
+1419,2026-11-09,Cafe Latte,Hot Coffee,1,209,209,UPI
+1420,2026-11-16,Chocolate Frappe,Cold Coffee,3,260,780,Cash
+1421,2026-11-28,Americano,Hot Coffee,1,150,150,Card
+1422,2026-11-21,Paneer Sandwich,Food,1,231,231,UPI
+1423,2026-11-23,Masala Tea,Tea,1,72,72,UPI
+1424,2026-11-18,Chocolate Frappe,Cold Coffee,1,260,260,Cash
+1425,2026-11-13,Cappuccino,Hot Coffee,1,198,198,UPI
+1426,2026-11-06,Cafe Latte,Hot Coffee,1,209,209,UPI
+1427,2026-11-26,Cappuccino,Hot Coffee,1,180,180,Cash
+1428,2026-11-25,Cheese Garlic Bread,Food,2,190,380,UPI
+1429,2026-11-01,Chocolate Frappe,Cold Coffee,1,286,286,UPI
+1430,2026-11-22,Veg Sandwich,Food,1,176,176,Cash
+1431,2026-11-03,Cafe Latte,Hot Coffee,1,209,209,UPI
+1432,2026-11-23,Cold Coffee,Cold Coffee,1,242,242,UPI
+1433,2026-11-25,Cold Coffee,Cold Coffee,2,220,440,UPI
+1434,2026-11-04,Veg Sandwich,Food,2,160,320,Card
+1435,2026-11-14,Veg Sandwich,Food,2,160,320,Cash
+1436,2026-11-04,Cappuccino,Hot Coffee,1,198,198,UPI
+1437,2026-11-18,Cheesecake,Dessert,1,253,253,UPI
+1438,2026-11-28,Cappuccino,Hot Coffee,1,198,198,UPI
+1439,2026-11-03,Cheese Garlic Bread,Food,1,190,190,UPI
+1440,2026-11-12,Americano,Hot Coffee,1,150,150,UPI
+1441,2026-11-30,Cafe Latte,Hot Coffee,1,171,171,Card
+1442,2026-11-10,Paneer Sandwich,Food,1,210,210,UPI
+1443,2026-11-04,Cappuccino,Hot Coffee,1,180,180,Cash
+1444,2026-11-15,Cold Coffee,Cold Coffee,1,220,220,UPI
+1445,2026-11-16,Cold Coffee,Cold Coffee,2,220,440,UPI
+1446,2026-11-20,Cafe Latte,Hot Coffee,3,209,627,UPI
+1447,2026-11-10,Veg Sandwich,Food,1,144,144,UPI
+1448,2026-11-29,Cheese Garlic Bread,Food,3,190,570,Cash
+1449,2026-11-16,Cheese Garlic Bread,Food,1,190,190,Card
+1450,2026-11-09,Cold Coffee,Cold Coffee,3,242,726,Card
+1451,2026-11-29,Chocolate Frappe,Cold Coffee,3,260,780,UPI
+1452,2026-11-28,Cafe Latte,Hot Coffee,1,190,190,Cash
+1453,2026-11-15,Cafe Latte,Hot Coffee,2,209,418,UPI
+1454,2026-11-01,Cappuccino,Hot Coffee,3,198,594,Card
+1455,2026-11-18,Cheesecake,Dessert,2,230,460,UPI
+1456,2026-11-17,Cheese Garlic Bread,Food,3,190,570,UPI
+1457,2026-11-05,Veg Sandwich,Food,1,160,160,UPI
+1458,2026-11-20,Iced Latte,Cold Coffee,1,240,240,UPI
+1459,2026-11-26,Iced Latte,Cold Coffee,2,216,432,UPI
+1460,2026-11-04,Iced Latte,Cold Coffee,1,240,240,Card
+1461,2026-11-22,Chocolate Frappe,Cold Coffee,1,260,260,Cash
+1462,2026-11-05,Cold Coffee,Cold Coffee,1,242,242,Card
+1463,2026-11-23,Cappuccino,Hot Coffee,1,180,180,UPI
+1464,2026-11-13,Cappuccino,Hot Coffee,1,198,198,UPI
+1465,2026-11-01,Cheesecake,Dessert,2,230,460,UPI
+1466,2026-11-29,Iced Latte,Cold Coffee,1,240,240,UPI
+1467,2026-11-05,Cheesecake,Dessert,2,230,460,UPI
+1468,2026-11-18,Cappuccino,Hot Coffee,2,180,360,UPI
+1469,2026-11-06,Chocolate Frappe,Cold Coffee,1,286,286,UPI
+1470,2026-11-28,Cappuccino,Hot Coffee,1,162,162,UPI
+1471,2026-11-23,Cafe Latte,Hot Coffee,1,190,190,UPI
+1472,2026-11-25,Espresso,Hot Coffee,3,132,396,Cash
+1473,2026-11-13,Americano,Hot Coffee,2,150,300,UPI
+1474,2026-11-15,Brownie,Dessert,1,140,140,Card
+1475,2026-11-20,Cafe Latte,Hot Coffee,1,190,190,UPI
+1476,2026-11-24,Masala Tea,Tea,1,80,80,Cash
+1477,2026-11-26,Iced Latte,Cold Coffee,1,264,264,Cash
+1478,2026-11-01,Cold Coffee,Cold Coffee,3,220,660,Cash
+1479,2026-11-20,Chocolate Frappe,Cold Coffee,2,260,520,Cash
+1480,2026-11-04,Cappuccino,Hot Coffee,1,180,180,Card
+1481,2026-11-09,Blueberry Muffin,Dessert,2,130,260,UPI
+1482,2026-11-25,Paneer Sandwich,Food,1,210,210,UPI
+1483,2026-11-08,Veg Sandwich,Food,2,160,320,UPI
+1484,2026-11-24,Iced Latte,Cold Coffee,1,216,216,UPI
+1485,2026-11-14,Cappuccino,Hot Coffee,1,162,162,UPI
+1486,2026-11-07,Brownie,Dessert,3,154,462,UPI
+1487,2026-11-11,Cold Coffee,Cold Coffee,1,242,242,UPI
+1488,2026-11-16,Espresso,Hot Coffee,2,120,240,UPI
+1489,2026-11-23,Cold Coffee,Cold Coffee,4,198,792,UPI
+1490,2026-11-19,Paneer Sandwich,Food,1,189,189,UPI
+1491,2026-11-28,Masala Tea,Tea,1,72,72,Cash
+1492,2026-11-27,Veg Sandwich,Food,1,160,160,Cash
+1493,2026-11-23,Paneer Sandwich,Food,1,210,210,UPI
+1494,2026-11-19,Cappuccino,Hot Coffee,1,180,180,UPI
+1495,2026-11-09,Brownie,Dessert,1,154,154,UPI
+1496,2026-11-13,Cold Coffee,Cold Coffee,2,242,484,UPI
+1497,2026-11-04,Masala Tea,Tea,1,80,80,Cash
+1498,2026-11-12,Espresso,Hot Coffee,1,120,120,UPI
+1499,2026-11-28,Blueberry Muffin,Dessert,2,130,260,Card
+1500,2026-11-13,Cafe Latte,Hot Coffee,1,190,190,UPI
+1501,2026-11-04,Americano,Hot Coffee,2,165,330,Cash
+1502,2026-11-20,Iced Latte,Cold Coffee,1,216,216,UPI
+1503,2026-11-29,Cappuccino,Hot Coffee,3,180,540,UPI
+1504,2026-11-27,Cappuccino,Hot Coffee,1,180,180,Cash
+1505,2026-11-09,Masala Tea,Tea,1,80,80,UPI
+1506,2026-11-14,Cold Coffee,Cold Coffee,2,220,440,Cash
+1507,2026-11-16,Brownie,Dessert,1,126,126,UPI
+1508,2026-11-08,Cafe Latte,Hot Coffee,1,190,190,UPI
+1509,2026-11-09,Veg Sandwich,Food,1,160,160,UPI
+1510,2026-11-08,Iced Latte,Cold Coffee,2,240,480,Cash
+1511,2026-11-30,Masala Tea,Tea,1,80,80,UPI
+1512,2026-11-23,Chocolate Frappe,Cold Coffee,1,260,260,Card
+1513,2026-11-26,Iced Latte,Cold Coffee,1,240,240,Cash
+1514,2026-11-25,Cheesecake,Dessert,1,230,230,Cash
+1515,2026-11-29,Cold Coffee,Cold Coffee,1,220,220,UPI
+1516,2026-11-04,Cappuccino,Hot Coffee,1,180,180,Cash
+1517,2026-11-27,Green Tea,Tea,1,81,81,Card
+1518,2026-11-02,Paneer Sandwich,Food,1,231,231,UPI
+1519,2026-11-15,Espresso,Hot Coffee,1,120,120,UPI
+1520,2026-11-18,Cold Coffee,Cold Coffee,1,198,198,UPI
+1521,2026-11-11,Cheese Garlic Bread,Food,1,171,171,UPI
+1522,2026-11-05,Veg Sandwich,Food,1,176,176,Cash
+1523,2026-11-06,Blueberry Muffin,Dessert,1,130,130,UPI
+1524,2026-11-25,Chocolate Frappe,Cold Coffee,1,260,260,UPI
+1525,2026-11-10,Masala Tea,Tea,1,80,80,UPI
+1526,2026-11-10,Cafe Latte,Hot Coffee,1,171,171,UPI
+1527,2026-11-28,Cheesecake,Dessert,2,230,460,UPI
+1528,2026-11-05,Cold Coffee,Cold Coffee,1,220,220,Card
+1529,2026-11-28,Veg Sandwich,Food,1,176,176,UPI
+1530,2026-11-28,Cold Coffee,Cold Coffee,1,198,198,UPI
+1531,2026-11-18,Chocolate Frappe,Cold Coffee,1,260,260,Cash
+1532,2026-11-05,Veg Sandwich,Food,1,160,160,UPI
+1533,2026-11-05,Iced Latte,Cold Coffee,1,264,264,UPI
+1534,2026-11-09,Brownie,Dessert,1,140,140,UPI
+1535,2026-11-18,Cold Coffee,Cold Coffee,1,220,220,Card
+1536,2026-11-05,Masala Tea,Tea,2,80,160,Cash
+1537,2026-11-14,Cold Coffee,Cold Coffee,3,220,660,UPI
+1538,2026-11-04,Cold Coffee,Cold Coffee,1,220,220,UPI
+1539,2026-11-17,Cold Coffee,Cold Coffee,1,220,220,UPI
+1540,2026-11-01,Cappuccino,Hot Coffee,2,180,360,Cash
+1541,2026-11-22,Americano,Hot Coffee,1,150,150,UPI
+1542,2026-11-02,Masala Tea,Tea,2,88,176,Card
+1543,2026-11-06,Masala Tea,Tea,1,80,80,Cash
+1544,2026-11-06,Masala Tea,Tea,3,88,264,UPI
+1545,2026-11-25,Espresso,Hot Coffee,4,120,480,Cash
+1546,2026-11-02,Cafe Latte,Hot Coffee,1,190,190,Card
+1547,2026-11-13,Cappuccino,Hot Coffee,1,180,180,UPI
+1548,2026-11-18,Veg Sandwich,Food,1,176,176,Cash
+1549,2026-11-16,Cheese Garlic Bread,Food,1,190,190,Card
+1550,2026-11-21,Cafe Latte,Hot Coffee,1,190,190,UPI
+1551,2026-11-25,Masala Tea,Tea,4,80,320,Card
+1552,2026-11-12,Cappuccino,Hot Coffee,1,180,180,UPI
+1553,2026-11-25,Cafe Latte,Hot Coffee,1,190,190,Cash
+1554,2026-11-10,Cappuccino,Hot Coffee,2,180,360,Cash
+1555,2026-11-30,Cafe Latte,Hot Coffee,1,190,190,UPI
+1556,2026-11-16,Green Tea,Tea,1,81,81,UPI
+1557,2026-11-23,Brownie,Dessert,3,154,462,UPI
+1558,2026-11-27,Cappuccino,Hot Coffee,1,180,180,UPI
+1559,2026-11-24,Chocolate Frappe,Cold Coffee,1,234,234,UPI
+1560,2026-11-26,Green Tea,Tea,1,99,99,UPI
+1561,2026-11-17,Cheesecake,Dessert,3,230,690,UPI
+1562,2026-11-02,Masala Tea,Tea,1,72,72,UPI
+1563,2026-11-15,Cafe Latte,Hot Coffee,1,190,190,UPI
+1564,2026-11-06,Masala Tea,Tea,1,88,88,Card
+1565,2026-11-27,Cafe Latte,Hot Coffee,1,190,190,UPI
+1566,2026-11-08,Blueberry Muffin,Dessert,3,143,429,UPI
+1567,2026-11-07,Cold Coffee,Cold Coffee,1,220,220,UPI
+1568,2026-11-08,Green Tea,Tea,3,90,270,UPI
+1569,2026-11-20,Espresso,Hot Coffee,1,120,120,Cash
+1570,2026-11-18,Cold Coffee,Cold Coffee,1,220,220,UPI
+1571,2026-11-29,Cheese Garlic Bread,Food,2,190,380,UPI
+1572,2026-11-13,Masala Tea,Tea,1,88,88,Card
+1573,2026-11-09,Cold Coffee,Cold Coffee,1,198,198,Cash
+1574,2026-11-02,Brownie,Dessert,2,154,308,Cash
+1575,2026-11-01,Cheese Garlic Bread,Food,1,190,190,Card
+1576,2026-11-12,Cafe Latte,Hot Coffee,1,171,171,Card
+1577,2026-11-28,Chocolate Frappe,Cold Coffee,3,286,858,UPI
+1578,2026-11-16,Iced Latte,Cold Coffee,1,240,240,UPI
+1579,2026-11-27,Masala Tea,Tea,1,80,80,UPI
+1580,2026-11-04,Cold Coffee,Cold Coffee,1,220,220,UPI
+1581,2026-11-03,Cafe Latte,Hot Coffee,1,171,171,UPI
+1582,2026-11-26,Brownie,Dessert,1,140,140,UPI
+1583,2026-11-04,Brownie,Dessert,2,140,280,Cash
+1584,2026-11-02,Paneer Sandwich,Food,1,210,210,Cash
+1585,2026-11-13,Blueberry Muffin,Dessert,1,117,117,Cash
+1586,2026-11-28,Veg Sandwich,Food,1,144,144,UPI
+1587,2026-11-21,Veg Sandwich,Food,1,176,176,UPI
+1588,2026-11-03,Veg Sandwich,Food,1,144,144,UPI
+1589,2026-11-26,Iced Latte,Cold Coffee,2,216,432,UPI
+1590,2026-11-26,Iced Latte,Cold Coffee,1,240,240,Card
+1591,2026-11-25,Cafe Latte,Hot Coffee,1,171,171,Card
+1592,2026-11-28,Masala Tea,Tea,2,80,160,Card
+1593,2026-11-08,Cafe Latte,Hot Coffee,1,190,190,Card
+1594,2026-11-30,Cafe Latte,Hot Coffee,1,190,190,Card
+1595,2026-11-10,Chocolate Frappe,Cold Coffee,2,260,520,UPI
+1596,2026-11-25,Cold Coffee,Cold Coffee,1,220,220,UPI
+1597,2026-11-18,Cappuccino,Hot Coffee,1,180,180,UPI
+1598,2026-11-24,Paneer Sandwich,Food,1,210,210,UPI
+1599,2026-11-19,Cheese Garlic Bread,Food,1,171,171,UPI
+1600,2026-11-20,Cappuccino,Hot Coffee,1,180,180,UPI
+1601,2026-11-19,Espresso,Hot Coffee,2,108,216,Card
+1602,2026-11-24,Cold Coffee,Cold Coffee,1,198,198,UPI
+1603,2026-11-23,Paneer Sandwich,Food,2,210,420,Card
+1604,2026-11-05,Paneer Sandwich,Food,3,210,630,Cash
+1605,2026-11-25,Cappuccino,Hot Coffee,1,162,162,Cash
+1606,2026-11-17,Veg Sandwich,Food,2,160,320,Cash
+1607,2026-11-10,Americano,Hot Coffee,2,150,300,UPI
+1608,2026-11-16,Cold Coffee,Cold Coffee,4,198,792,Cash
+1609,2026-11-30,Blueberry Muffin,Dessert,1,130,130,UPI
+1610,2026-11-26,Cappuccino,Hot Coffee,1,162,162,Card
+1611,2026-11-26,Cappuccino,Hot Coffee,1,162,162,UPI
+1612,2026-11-14,Cold Coffee,Cold Coffee,1,198,198,UPI
+1613,2026-11-24,Masala Tea,Tea,1,80,80,Cash
+1614,2026-11-12,Brownie,Dessert,1,140,140,Cash
+1615,2026-11-21,Blueberry Muffin,Dessert,1,130,130,UPI
+1616,2026-11-20,Americano,Hot Coffee,3,150,450,Cash
+1617,2026-11-08,Cappuccino,Hot Coffee,1,180,180,UPI
+1618,2026-11-08,Paneer Sandwich,Food,1,231,231,Cash
+1619,2026-11-02,Cafe Latte,Hot Coffee,1,190,190,UPI
+1620,2026-11-05,Cheese Garlic Bread,Food,1,190,190,UPI
+1621,2026-11-14,Masala Tea,Tea,1,88,88,UPI
+1622,2026-11-15,Americano,Hot Coffee,1,150,150,UPI
+1623,2026-11-05,Paneer Sandwich,Food,1,231,231,UPI
+1624,2026-11-13,Cappuccino,Hot Coffee,1,162,162,UPI
+1625,2026-11-19,Cold Coffee,Cold Coffee,1,242,242,UPI
+1626,2026-11-07,Chocolate Frappe,Cold Coffee,1,260,260,UPI
+1627,2026-11-11,Iced Latte,Cold Coffee,1,240,240,UPI
+1628,2026-11-12,Green Tea,Tea,1,81,81,UPI
+1629,2026-11-16,Masala Tea,Tea,1,80,80,Cash
+1630,2026-11-11,Blueberry Muffin,Dessert,1,130,130,Card
+1631,2026-11-23,Blueberry Muffin,Dessert,1,130,130,UPI
+1632,2026-11-10,Iced Latte,Cold Coffee,2,240,480,Card
+1633,2026-11-14,Americano,Hot Coffee,4,165,660,UPI
+1634,2026-11-12,Veg Sandwich,Food,3,160,480,UPI
+1635,2026-11-06,Blueberry Muffin,Dessert,1,117,117,Cash
+1636,2026-11-21,Cafe Latte,Hot Coffee,1,190,190,Cash
+1637,2026-11-08,Iced Latte,Cold Coffee,1,216,216,Cash
+1638,2026-11-09,Cold Coffee,Cold Coffee,2,220,440,UPI
+1639,2026-11-24,Espresso,Hot Coffee,2,132,264,Cash
+1640,2026-11-29,Green Tea,Tea,2,99,198,UPI
+1641,2026-11-21,Cold Coffee,Cold Coffee,2,220,440,UPI
+1642,2026-11-28,Veg Sandwich,Food,1,160,160,UPI
+1643,2026-11-26,Paneer Sandwich,Food,2,210,420,Card
+1644,2026-11-15,Paneer Sandwich,Food,2,210,420,UPI
+1645,2026-11-24,Cold Coffee,Cold Coffee,1,198,198,Cash
+1646,2026-11-10,Cafe Latte,Hot Coffee,3,190,570,Cash
+1647,2026-11-14,Veg Sandwich,Food,1,160,160,Cash
+1648,2026-11-17,Paneer Sandwich,Food,4,189,756,Cash
+1649,2026-11-29,Iced Latte,Cold Coffee,2,240,480,Card
+1650,2026-11-26,Cheese Garlic Bread,Food,1,190,190,UPI
+1651,2026-11-15,Cappuccino,Hot Coffee,1,180,180,UPI
+1652,2026-11-20,Cheese Garlic Bread,Food,1,190,190,UPI
+1653,2026-11-07,Americano,Hot Coffee,2,150,300,UPI
+1654,2026-11-25,Cappuccino,Hot Coffee,2,180,360,UPI
+1655,2026-11-17,Chocolate Frappe,Cold Coffee,1,234,234,UPI
+1656,2026-11-16,Americano,Hot Coffee,2,150,300,UPI
+1657,2026-11-23,Espresso,Hot Coffee,1,132,132,UPI
+1658,2026-11-19,Espresso,Hot Coffee,1,132,132,UPI
+1659,2026-11-03,Cold Coffee,Cold Coffee,1,220,220,Card
+1660,2026-11-09,Veg Sandwich,Food,1,160,160,UPI
+1661,2026-11-06,Espresso,Hot Coffee,1,120,120,Card
+1662,2026-11-23,Masala Tea,Tea,1,80,80,Card
+1663,2026-11-02,Paneer Sandwich,Food,1,210,210,UPI
+1664,2026-11-07,Cappuccino,Hot Coffee,1,180,180,Cash
+1665,2026-11-18,Cappuccino,Hot Coffee,2,180,360,UPI
+1666,2026-11-21,Cheese Garlic Bread,Food,1,190,190,Cash
+1667,2026-11-16,Paneer Sandwich,Food,2,210,420,UPI
+1668,2026-11-26,Chocolate Frappe,Cold Coffee,1,260,260,UPI
+1669,2026-11-28,Paneer Sandwich,Food,1,210,210,UPI
+1670,2026-11-04,Americano,Hot Coffee,1,150,150,UPI
+1671,2026-11-29,Cold Coffee,Cold Coffee,1,198,198,Card
+1672,2026-11-19,Veg Sandwich,Food,1,160,160,Cash
+1673,2026-11-20,Cafe Latte,Hot Coffee,1,190,190,Cash
+1674,2026-11-03,Veg Sandwich,Food,1,160,160,Card
+1675,2026-11-19,Iced Latte,Cold Coffee,1,264,264,Cash
+1676,2026-11-22,Veg Sandwich,Food,1,144,144,UPI
+1677,2026-11-18,Iced Latte,Cold Coffee,1,240,240,Card
+1678,2026-11-03,Cold Coffee,Cold Coffee,2,220,440,UPI
+1679,2026-11-16,Cappuccino,Hot Coffee,1,180,180,UPI
+1680,2026-11-29,Cappuccino,Hot Coffee,3,180,540,UPI
+1681,2026-11-22,Veg Sandwich,Food,2,160,320,Card
+1682,2026-11-05,Americano,Hot Coffee,3,150,450,UPI
+1683,2026-11-29,Americano,Hot Coffee,2,165,330,UPI
+1684,2026-11-29,Cappuccino,Hot Coffee,1,180,180,UPI
+1685,2026-11-06,Cappuccino,Hot Coffee,1,180,180,UPI
+1686,2026-11-25,Paneer Sandwich,Food,1,210,210,UPI
+1687,2026-11-13,Cold Coffee,Cold Coffee,2,198,396,Cash
+1688,2026-11-18,Blueberry Muffin,Dessert,1,130,130,Card
+1689,2026-11-14,Cappuccino,Hot Coffee,1,162,162,UPI
+1690,2026-11-24,Masala Tea,Tea,3,88,264,UPI
+1691,2026-11-30,Cold Coffee,Cold Coffee,1,242,242,UPI
+1692,2026-11-24,Cold Coffee,Cold Coffee,1,220,220,UPI
+1693,2026-11-28,Cheese Garlic Bread,Food,2,190,380,UPI
+1694,2026-11-29,Blueberry Muffin,Dessert,1,130,130,Cash
+1695,2026-11-03,Cheese Garlic Bread,Food,1,190,190,Cash
+1696,2026-11-08,Cappuccino,Hot Coffee,2,180,360,UPI
+1697,2026-11-22,Cappuccino,Hot Coffee,1,180,180,UPI
+1698,2026-11-18,Masala Tea,Tea,1,80,80,UPI
+1699,2026-11-02,Cafe Latte,Hot Coffee,1,171,171,UPI
+1700,2026-11-03,Veg Sandwich,Food,1,160,160,Card
+1701,2026-11-16,Chocolate Frappe,Cold Coffee,1,260,260,Cash
+1702,2026-11-19,Chocolate Frappe,Cold Coffee,3,260,780,Card
+1703,2026-11-06,Paneer Sandwich,Food,2,210,420,Card
+1704,2026-11-06,Veg Sandwich,Food,1,160,160,Cash
+1705,2026-11-04,Espresso,Hot Coffee,1,132,132,Card
+1706,2026-11-17,Espresso,Hot Coffee,1,120,120,UPI
+1707,2026-11-01,Masala Tea,Tea,2,88,176,UPI
+1708,2026-11-18,Iced Latte,Cold Coffee,1,240,240,UPI
+1709,2026-11-15,Cafe Latte,Hot Coffee,1,190,190,UPI
+1710,2026-11-14,Cold Coffee,Cold Coffee,1,220,220,UPI
+1711,2026-11-21,Veg Sandwich,Food,4,160,640,UPI
+1712,2026-11-16,Paneer Sandwich,Food,1,210,210,Cash
+1713,2026-11-22,Chocolate Frappe,Cold Coffee,2,260,520,Cash
+1714,2026-11-23,Cold Coffee,Cold Coffee,1,242,242,UPI
+1715,2026-11-28,Cafe Latte,Hot Coffee,3,171,513,UPI
+1716,2026-11-24,Iced Latte,Cold Coffee,1,240,240,Cash
+1717,2026-11-16,Cafe Latte,Hot Coffee,1,190,190,UPI
+1718,2026-11-15,Chocolate Frappe,Cold Coffee,3,260,780,UPI
+1719,2026-11-08,Green Tea,Tea,3,90,270,UPI
+1720,2026-11-18,Americano,Hot Coffee,1,135,135,UPI
+1721,2026-11-05,Espresso,Hot Coffee,1,108,108,UPI
+1722,2026-11-28,Cappuccino,Hot Coffee,1,180,180,Cash
+1723,2026-11-26,Cheese Garlic Bread,Food,1,209,209,Cash
+1724,2026-11-04,Masala Tea,Tea,1,72,72,Cash
+1725,2026-11-24,Cappuccino,Hot Coffee,2,198,396,UPI
+1726,2026-11-04,Cheese Garlic Bread,Food,1,190,190,Cash
+1727,2026-11-22,Iced Latte,Cold Coffee,2,216,432,Cash
+1728,2026-11-03,Iced Latte,Cold Coffee,1,240,240,UPI
+1729,2026-11-15,Brownie,Dessert,1,140,140,Cash
+1730,2026-11-20,Espresso,Hot Coffee,1,132,132,UPI
+1731,2026-11-22,Cappuccino,Hot Coffee,1,180,180,UPI
+1732,2026-11-13,Chocolate Frappe,Cold Coffee,1,260,260,UPI
+1733,2026-11-28,Cappuccino,Hot Coffee,1,180,180,UPI
+1734,2026-11-24,Green Tea,Tea,3,90,270,UPI
+1735,2026-11-07,Cappuccino,Hot Coffee,2,162,324,UPI
+1736,2026-11-21,Americano,Hot Coffee,2,150,300,UPI
+1737,2026-11-22,Cappuccino,Hot Coffee,1,162,162,Card
+1738,2026-11-11,Cold Coffee,Cold Coffee,1,220,220,UPI
+1739,2026-11-23,Cappuccino,Hot Coffee,1,180,180,UPI
+1740,2026-11-27,Cappuccino,Hot Coffee,1,180,180,UPI
+1741,2026-11-25,Cheese Garlic Bread,Food,1,171,171,Card
+1742,2026-11-23,Cafe Latte,Hot Coffee,1,190,190,UPI
+1743,2026-11-20,Cold Coffee,Cold Coffee,1,242,242,Card
+1744,2026-11-09,Espresso,Hot Coffee,1,120,120,UPI
+1745,2026-11-24,Cold Coffee,Cold Coffee,1,198,198,UPI
+1746,2026-11-11,Cafe Latte,Hot Coffee,1,171,171,UPI
+1747,2026-11-16,Masala Tea,Tea,1,88,88,UPI
+1748,2026-11-10,Cappuccino,Hot Coffee,1,162,162,Cash
+1749,2026-11-10,Cheese Garlic Bread,Food,1,190,190,Card
+1750,2026-11-05,Brownie,Dessert,1,154,154,UPI
+1751,2026-11-29,Americano,Hot Coffee,1,150,150,Card
+1752,2026-11-05,Americano,Hot Coffee,2,150,300,UPI
+1753,2026-11-03,Americano,Hot Coffee,1,150,150,UPI
+1754,2026-11-29,Masala Tea,Tea,1,72,72,UPI
+1755,2026-11-17,Cappuccino,Hot Coffee,3,162,486,UPI
+1756,2026-11-14,Cheese Garlic Bread,Food,1,209,209,Cash
+1757,2026-11-23,Veg Sandwich,Food,2,144,288,UPI
+1758,2026-11-12,Paneer Sandwich,Food,2,189,378,UPI
+1759,2026-11-04,Iced Latte,Cold Coffee,1,264,264,UPI
+1760,2026-11-22,Blueberry Muffin,Dessert,1,130,130,UPI
+1761,2026-11-06,Espresso,Hot Coffee,2,120,240,UPI
+1762,2026-11-17,Cold Coffee,Cold Coffee,4,220,880,Cash
+1763,2026-11-29,Cafe Latte,Hot Coffee,1,190,190,UPI
+1764,2026-11-29,Cheesecake,Dessert,1,253,253,UPI
+1765,2026-11-11,Chocolate Frappe,Cold Coffee,1,260,260,UPI
+1766,2026-11-24,Paneer Sandwich,Food,1,210,210,UPI
+1767,2026-11-19,Cappuccino,Hot Coffee,2,198,396,UPI
+1768,2026-11-15,Blueberry Muffin,Dessert,1,130,130,Cash
+1769,2026-11-05,Iced Latte,Cold Coffee,2,240,480,Card
+1770,2026-11-12,Iced Latte,Cold Coffee,2,264,528,UPI
+1771,2026-11-20,Blueberry Muffin,Dessert,1,130,130,Card
+1772,2026-11-30,Cold Coffee,Cold Coffee,1,198,198,UPI
+1773,2026-11-01,Cold Coffee,Cold Coffee,2,220,440,Cash
+1774,2026-11-22,Chocolate Frappe,Cold Coffee,2,286,572,Cash
+1775,2026-11-26,Cappuccino,Hot Coffee,2,162,324,Cash
+1776,2026-11-29,Cafe Latte,Hot Coffee,1,209,209,Cash
+1777,2026-11-13,Cappuccino,Hot Coffee,1,198,198,UPI
+1778,2026-11-04,Americano,Hot Coffee,1,165,165,UPI
+1779,2026-11-09,Cheese Garlic Bread,Food,2,190,380,UPI
+1780,2026-11-26,Chocolate Frappe,Cold Coffee,1,260,260,UPI
+1781,2026-11-27,Cold Coffee,Cold Coffee,1,220,220,Cash
+1782,2026-11-20,Cold Coffee,Cold Coffee,1,198,198,UPI
+1783,2026-11-04,Cold Coffee,Cold Coffee,1,242,242,UPI
+1784,2026-11-04,Masala Tea,Tea,2,80,160,UPI
+1785,2026-11-15,Brownie,Dessert,1,140,140,UPI
+1786,2026-11-18,Brownie,Dessert,1,140,140,Cash
+1787,2026-11-01,Cold Coffee,Cold Coffee,2,220,440,Cash
+1788,2026-11-21,Cafe Latte,Hot Coffee,2,190,380,UPI
+1789,2026-11-17,Iced Latte,Cold Coffee,1,264,264,UPI
+1790,2026-11-01,Chocolate Frappe,Cold Coffee,1,286,286,UPI
+1791,2026-11-03,Iced Latte,Cold Coffee,3,264,792,UPI
+1792,2026-11-14,Masala Tea,Tea,2,80,160,Cash
+1793,2026-11-22,Chocolate Frappe,Cold Coffee,1,260,260,UPI
+1794,2026-11-25,Cafe Latte,Hot Coffee,1,190,190,UPI
+1795,2026-11-13,Cold Coffee,Cold Coffee,1,198,198,UPI
+1796,2026-11-09,Cold Coffee,Cold Coffee,1,220,220,Card
+1797,2026-11-30,Americano,Hot Coffee,2,165,330,Cash
+1798,2026-11-14,Cappuccino,Hot Coffee,1,162,162,UPI
+1799,2026-11-10,Veg Sandwich,Food,1,160,160,UPI
+1800,2026-11-14,Cold Coffee,Cold Coffee,2,198,396,UPI
+1801,2026-11-01,Cappuccino,Hot Coffee,3,180,540,Card
+1802,2026-11-10,Chocolate Frappe,Cold Coffee,2,234,468,UPI
+1803,2026-11-16,Veg Sandwich,Food,1,160,160,UPI
+1804,2026-11-28,Cafe Latte,Hot Coffee,1,209,209,Card
+1805,2026-11-23,Paneer Sandwich,Food,1,210,210,Cash
+1806,2026-11-24,Brownie,Dessert,1,140,140,UPI
+1807,2026-11-17,Chocolate Frappe,Cold Coffee,1,260,260,UPI
+1808,2026-11-04,Masala Tea,Tea,1,80,80,UPI
+1809,2026-11-12,Espresso,Hot Coffee,1,108,108,UPI
+1810,2026-11-30,Cheesecake,Dessert,2,230,460,UPI
+1811,2026-11-02,Cold Coffee,Cold Coffee,4,220,880,Card
+1812,2026-11-27,Brownie,Dessert,1,140,140,Card
+1813,2026-11-21,Chocolate Frappe,Cold Coffee,1,234,234,UPI
+1814,2026-11-09,Espresso,Hot Coffee,1,132,132,UPI
+1815,2026-11-24,Espresso,Hot Coffee,1,120,120,UPI
+1816,2026-11-26,Green Tea,Tea,1,99,99,UPI
+1817,2026-11-02,Chocolate Frappe,Cold Coffee,1,260,260,Cash
+1818,2026-11-04,Espresso,Hot Coffee,2,120,240,UPI
+1819,2026-11-20,Veg Sandwich,Food,1,160,160,UPI
+1820,2026-11-30,Cheese Garlic Bread,Food,3,209,627,UPI
+1821,2026-11-01,Iced Latte,Cold Coffee,1,216,216,UPI
+1822,2026-11-20,Iced Latte,Cold Coffee,1,240,240,UPI
+1823,2026-11-05,Espresso,Hot Coffee,1,108,108,Cash
+1824,2026-11-20,Veg Sandwich,Food,1,160,160,Cash
+1825,2026-11-19,Cold Coffee,Cold Coffee,1,242,242,UPI
+1826,2026-11-03,Cheese Garlic Bread,Food,4,209,836,Cash
+1827,2026-11-21,Cold Coffee,Cold Coffee,1,220,220,UPI
+1828,2026-11-27,Chocolate Frappe,Cold Coffee,1,260,260,Cash
+1829,2026-11-26,Cafe Latte,Hot Coffee,1,190,190,UPI
+1830,2026-11-01,Cappuccino,Hot Coffee,1,180,180,UPI
+1831,2026-11-08,Veg Sandwich,Food,1,144,144,Card
+1832,2026-11-08,Iced Latte,Cold Coffee,1,240,240,UPI
+1833,2026-11-14,Chocolate Frappe,Cold Coffee,2,260,520,UPI
+1834,2026-11-05,Cheesecake,Dessert,1,230,230,UPI
+1835,2026-11-26,Cheesecake,Dessert,1,253,253,UPI
+1836,2026-11-24,Cheese Garlic Bread,Food,2,190,380,UPI
+1837,2026-11-25,Cappuccino,Hot Coffee,2,180,360,UPI
+1838,2026-11-06,Chocolate Frappe,Cold Coffee,1,260,260,Card
+1839,2026-11-01,Cheese Garlic Bread,Food,1,190,190,UPI
+1840,2026-11-28,Cold Coffee,Cold Coffee,1,220,220,UPI
+1841,2026-11-09,Americano,Hot Coffee,1,150,150,UPI
+1842,2026-11-20,Paneer Sandwich,Food,1,210,210,Cash
+1843,2026-11-28,Iced Latte,Cold Coffee,2,264,528,UPI
+1844,2026-11-02,Chocolate Frappe,Cold Coffee,1,286,286,UPI
+1845,2026-11-01,Blueberry Muffin,Dessert,2,117,234,UPI
+1846,2026-11-01,Masala Tea,Tea,1,80,80,Cash
+1847,2026-11-05,Cold Coffee,Cold Coffee,2,220,440,Cash
+1848,2026-11-02,Cold Coffee,Cold Coffee,2,242,484,UPI
+1849,2026-11-25,Cold Coffee,Cold Coffee,1,198,198,Cash
+1850,2026-11-19,Americano,Hot Coffee,1,150,150,UPI
+1851,2026-11-30,Paneer Sandwich,Food,1,210,210,UPI
+1852,2026-11-25,Paneer Sandwich,Food,2,210,420,UPI
+1853,2026-11-29,Cafe Latte,Hot Coffee,1,190,190,UPI
+1854,2026-11-08,Cafe Latte,Hot Coffee,1,190,190,UPI
+1855,2026-11-09,Cheese Garlic Bread,Food,1,190,190,UPI
+1856,2026-11-26,Espresso,Hot Coffee,2,132,264,UPI
+1857,2026-11-08,Iced Latte,Cold Coffee,1,216,216,UPI
+1858,2026-11-02,Iced Latte,Cold Coffee,1,216,216,UPI
+1859,2026-11-21,Green Tea,Tea,4,81,324,Cash
+1860,2026-11-25,Cappuccino,Hot Coffee,1,198,198,Cash
+1861,2026-11-30,Masala Tea,Tea,2,80,160,UPI
+1862,2026-11-28,Cold Coffee,Cold Coffee,1,220,220,UPI
+1863,2026-11-04,Masala Tea,Tea,1,80,80,UPI
+1864,2026-11-24,Espresso,Hot Coffee,2,120,240,UPI
+1865,2026-11-26,Iced Latte,Cold Coffee,1,240,240,UPI
+1866,2026-11-21,Iced Latte,Cold Coffee,2,240,480,UPI
+1867,2026-11-25,Cappuccino,Hot Coffee,1,180,180,Cash
+1868,2026-11-26,Cappuccino,Hot Coffee,1,162,162,Cash
+1869,2026-11-14,Cappuccino,Hot Coffee,1,180,180,UPI
+1870,2026-11-02,Cold Coffee,Cold Coffee,1,220,220,UPI
+1871,2026-11-14,Americano,Hot Coffee,1,135,135,Card
+1872,2026-11-07,Cheesecake,Dessert,1,230,230,UPI
+1873,2026-11-04,Cold Coffee,Cold Coffee,1,220,220,Card
+1874,2026-11-04,Paneer Sandwich,Food,1,210,210,UPI
+1875,2026-11-21,Blueberry Muffin,Dessert,1,130,130,UPI
+1876,2026-11-16,Americano,Hot Coffee,1,150,150,UPI
+1877,2026-11-17,Masala Tea,Tea,2,80,160,UPI
+1878,2026-11-23,Cheese Garlic Bread,Food,1,190,190,Card
+1879,2026-11-17,Masala Tea,Tea,1,80,80,UPI
+1880,2026-11-19,Cold Coffee,Cold Coffee,2,198,396,Card
+1881,2026-11-03,Cold Coffee,Cold Coffee,2,220,440,UPI
+1882,2026-11-26,Espresso,Hot Coffee,1,108,108,Card
+1883,2026-11-14,Chocolate Frappe,Cold Coffee,1,286,286,Card
+1884,2026-11-05,Blueberry Muffin,Dessert,1,117,117,UPI
+1885,2026-11-25,Cheesecake,Dessert,1,253,253,UPI
+1886,2026-11-23,Espresso,Hot Coffee,2,108,216,Cash
+1887,2026-11-02,Green Tea,Tea,4,90,360,UPI
+1888,2026-11-06,Cafe Latte,Hot Coffee,1,190,190,Card
+1889,2026-11-01,Brownie,Dessert,2,154,308,UPI
+1890,2026-11-09,Espresso,Hot Coffee,1,108,108,UPI
+1891,2026-11-03,Brownie,Dessert,1,140,140,UPI
+1892,2026-11-22,Paneer Sandwich,Food,2,231,462,Cash
+1893,2026-11-16,Americano,Hot Coffee,1,150,150,Card
+1894,2026-11-30,Espresso,Hot Coffee,1,120,120,UPI
+1895,2026-11-23,Paneer Sandwich,Food,1,210,210,Cash
+1896,2026-11-19,Cappuccino,Hot Coffee,4,162,648,Card
+1897,2026-11-16,Chocolate Frappe,Cold Coffee,1,286,286,UPI
+1898,2026-11-02,Brownie,Dessert,1,154,154,UPI
+1899,2026-11-03,Chocolate Frappe,Cold Coffee,1,286,286,Cash
+1900,2026-11-19,Cold Coffee,Cold Coffee,1,220,220,Cash
+1901,2026-11-01,Cold Coffee,Cold Coffee,1,198,198,UPI
+1902,2026-11-02,Americano,Hot Coffee,2,150,300,Cash
+1903,2026-11-07,Cheesecake,Dessert,2,230,460,UPI
+1904,2026-11-27,Cafe Latte,Hot Coffee,2,209,418,Card
+1905,2026-11-14,Cappuccino,Hot Coffee,2,180,360,Card
+1906,2026-11-22,Cafe Latte,Hot Coffee,1,209,209,Cash
+1907,2026-11-13,Cheesecake,Dessert,1,230,230,UPI
+1908,2026-11-06,Americano,Hot Coffee,1,150,150,UPI
+1909,2026-11-12,Cheese Garlic Bread,Food,1,171,171,UPI
+1910,2026-11-03,Green Tea,Tea,3,81,243,UPI
+1911,2026-11-24,Paneer Sandwich,Food,2,189,378,Cash
+1912,2026-11-06,Blueberry Muffin,Dessert,3,130,390,UPI
+1913,2026-11-12,Paneer Sandwich,Food,1,210,210,UPI
+1914,2026-11-30,Cheesecake,Dessert,1,253,253,UPI
+1915,2026-11-18,Cappuccino,Hot Coffee,1,162,162,UPI
+1916,2026-11-14,Paneer Sandwich,Food,1,231,231,UPI
+1917,2026-11-17,Chocolate Frappe,Cold Coffee,1,260,260,Cash
+1918,2026-11-24,Chocolate Frappe,Cold Coffee,1,234,234,Cash
+1919,2026-11-08,Cheese Garlic Bread,Food,1,171,171,UPI
+1920,2026-11-20,Blueberry Muffin,Dessert,3,130,390,Card
+1921,2026-11-27,Green Tea,Tea,1,90,90,Card
+1922,2026-11-18,Iced Latte,Cold Coffee,1,240,240,UPI
+1923,2026-11-14,Iced Latte,Cold Coffee,2,240,480,Cash
+1924,2026-11-05,Cold Coffee,Cold Coffee,1,198,198,UPI
+1925,2026-11-08,Cold Coffee,Cold Coffee,2,198,396,UPI
+1926,2026-11-29,Cold Coffee,Cold Coffee,2,220,440,UPI
+1927,2026-11-17,Americano,Hot Coffee,1,165,165,UPI
+1928,2026-11-10,Americano,Hot Coffee,2,150,300,Card
+1929,2026-11-13,Veg Sandwich,Food,1,176,176,Card
+1930,2026-11-18,Cold Coffee,Cold Coffee,2,220,440,Cash
+1931,2026-11-17,Brownie,Dessert,2,140,280,UPI
+1932,2026-11-21,Masala Tea,Tea,2,72,144,UPI
+1933,2026-11-08,Espresso,Hot Coffee,1,120,120,Card
+1934,2026-11-20,Cappuccino,Hot Coffee,1,180,180,UPI
+1935,2026-11-14,Cappuccino,Hot Coffee,2,180,360,UPI
+1936,2026-11-29,Blueberry Muffin,Dessert,3,117,351,UPI
+1937,2026-11-05,Cappuccino,Hot Coffee,1,162,162,UPI
+1938,2026-11-05,Iced Latte,Cold Coffee,1,240,240,UPI
+1939,2026-11-14,Brownie,Dessert,1,126,126,UPI
+1940,2026-11-16,Blueberry Muffin,Dessert,2,117,234,UPI
+1941,2026-11-21,Cafe Latte,Hot Coffee,4,190,760,UPI
+1942,2026-11-13,Espresso,Hot Coffee,1,132,132,UPI
+1943,2026-11-28,Cappuccino,Hot Coffee,1,180,180,UPI
+1944,2026-11-15,Americano,Hot Coffee,1,135,135,UPI
+1945,2026-11-04,Cappuccino,Hot Coffee,1,198,198,Card
+1946,2026-11-04,Chocolate Frappe,Cold Coffee,1,260,260,UPI
+1947,2026-11-30,Brownie,Dessert,1,140,140,Cash
+1948,2026-11-05,Chocolate Frappe,Cold Coffee,1,234,234,Cash
+1949,2026-11-29,Masala Tea,Tea,1,80,80,UPI
+1950,2026-11-09,Cappuccino,Hot Coffee,1,162,162,Cash
+1951,2026-11-03,Paneer Sandwich,Food,1,210,210,Cash
+1952,2026-11-10,Masala Tea,Tea,2,80,160,UPI
+1953,2026-11-19,Cheese Garlic Bread,Food,1,209,209,UPI
+1954,2026-11-13,Cheesecake,Dessert,2,207,414,UPI
+1955,2026-11-24,Cold Coffee,Cold Coffee,1,220,220,Card
+1956,2026-11-19,Americano,Hot Coffee,1,135,135,Cash
+1957,2026-11-13,Cappuccino,Hot Coffee,1,180,180,Card
+1958,2026-11-20,Cold Coffee,Cold Coffee,1,220,220,Card
+1959,2026-11-30,Cheesecake,Dessert,1,253,253,UPI
+1960,2026-11-13,Cold Coffee,Cold Coffee,1,220,220,Cash
+1961,2026-11-05,Veg Sandwich,Food,2,160,320,UPI
+1962,2026-11-13,Chocolate Frappe,Cold Coffee,1,234,234,Cash
+1963,2026-11-26,Cappuccino,Hot Coffee,1,180,180,UPI
+1964,2026-11-07,Cafe Latte,Hot Coffee,1,190,190,UPI
+1965,2026-11-29,Masala Tea,Tea,1,72,72,Cash
+1966,2026-11-18,Green Tea,Tea,2,90,180,Cash
+1967,2026-11-19,Cold Coffee,Cold Coffee,2,220,440,UPI
+1968,2026-11-10,Cappuccino,Hot Coffee,1,180,180,UPI
+1969,2026-11-28,Veg Sandwich,Food,1,144,144,UPI
+1970,2026-11-02,Cappuccino,Hot Coffee,1,180,180,Card
+1971,2026-11-09,Brownie,Dessert,1,140,140,UPI
+1972,2026-11-13,Cappuccino,Hot Coffee,2,162,324,UPI
+1973,2026-11-15,Americano,Hot Coffee,2,150,300,UPI
+1974,2026-11-15,Iced Latte,Cold Coffee,1,240,240,UPI
+1975,2026-11-05,Iced Latte,Cold Coffee,1,216,216,UPI
+1976,2026-11-07,Iced Latte,Cold Coffee,1,240,240,UPI
+1977,2026-11-03,Cold Coffee,Cold Coffee,1,198,198,Cash
+1978,2026-11-18,Blueberry Muffin,Dessert,1,143,143,Card
+1979,2026-11-11,Iced Latte,Cold Coffee,1,240,240,Card
+1980,2026-11-17,Iced Latte,Cold Coffee,3,264,792,UPI
+1981,2026-11-18,Cold Coffee,Cold Coffee,1,242,242,UPI
+1982,2026-11-22,Americano,Hot Coffee,1,165,165,Cash
+1983,2026-11-17,Chocolate Frappe,Cold Coffee,1,260,260,Cash
+1984,2026-11-20,Cappuccino,Hot Coffee,1,180,180,UPI
+1985,2026-11-18,Masala Tea,Tea,2,80,160,Cash
+1986,2026-11-20,Espresso,Hot Coffee,1,108,108,Cash
+1987,2026-11-19,Blueberry Muffin,Dessert,2,143,286,Cash
+1988,2026-11-10,Iced Latte,Cold Coffee,2,240,480,Cash
+1989,2026-11-08,Cheese Garlic Bread,Food,1,171,171,UPI
+1990,2026-11-24,Iced Latte,Cold Coffee,1,240,240,UPI
+1991,2026-11-11,Americano,Hot Coffee,3,150,450,UPI
+1992,2026-11-17,Paneer Sandwich,Food,1,189,189,UPI
+1993,2026-11-06,Masala Tea,Tea,1,80,80,Card
+1994,2026-11-13,Veg Sandwich,Food,3,144,432,UPI
+1995,2026-11-16,Cold Coffee,Cold Coffee,2,242,484,UPI
+1996,2026-11-19,Masala Tea,Tea,1,80,80,Cash
+1997,2026-11-16,Cheese Garlic Bread,Food,1,190,190,Cash
+1998,2026-11-11,Masala Tea,Tea,1,80,80,Cash
+1999,2026-11-29,Cold Coffee,Cold Coffee,2,198,396,UPI
+2000,2026-11-16,Masala Tea,Tea,1,72,72,Card
